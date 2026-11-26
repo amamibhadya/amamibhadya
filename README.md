@@ -37,7 +37,23 @@ A high-performance computing project comparing different approaches to XOR encry
 
 🔗 [View GitHub Repository](https://github.com/LahiruWanigasooriya/hpc-project)
 
-### 2. E-Commerce Web Application
+### 2. Kafka-based Order Message System
+
+**Technologies:** Python, Apache Kafka, Avro, Confluent Schema Registry, Docker
+
+A real-time event streaming pipeline that produces and consumes order messages using Avro serialization, with built-in fault tolerance.
+
+- Built a producer that generates order events and serializes them with Avro through the Schema Registry.
+- Built a consumer that keeps a real-time running average of order prices.
+- Retried transient failures with exponential backoff (2s, 4s, 8s).
+- Sent invalid messages and messages that failed every retry to a Dead Letter Queue (DLQ), so the pipeline never blocks.
+- Turned off auto-commit and committed offsets by hand, so no message is lost.
+
+**Type:** Individual Project
+
+🔗 [View GitHub Repository](https://github.com/amamibhadya/kafka-assignment)
+
+### 3. E-Commerce Web Application
 **Technologies:** React, JavaScript, HTML, CSS
 
 A web-based e-commerce application developed to provide an online shopping experience.
@@ -51,7 +67,7 @@ A web-based e-commerce application developed to provide an online shopping exper
 🔗 [View GitHub Repository](https://github.com/amamibhadya/ECommerce_Frontend)
 
 
-### 3. Flexor – Frontend Web Application
+### 4. Flexor – Frontend Web Application
 **Technologies:** React, TypeScript, JavaScript, CSS, UI Component Libraries
 
 A modern frontend web application built using React and TypeScript, focusing on reusable components, structured UI development, and an interactive user experience.
@@ -67,7 +83,7 @@ A modern frontend web application built using React and TypeScript, focusing on 
 
 
 
-### 4. Smart Grid Lambda Pipeline
+### 5. Smart Grid Lambda Pipeline
 **Technologies:** Python, Apache Kafka, Apache Spark, Apache Airflow, FastAPI, PostgreSQL, MinIO, Docker, Prometheus, Grafana
 
 A collaborative data engineering project that implements a Lambda architecture for smart-grid energy monitoring and billing.
@@ -80,6 +96,8 @@ A collaborative data engineering project that implements a Lambda architecture f
 **Type:** Group Project
 
 🔗 [View GitHub Repository](https://github.com/Raviyaa27/smartgrid-lambda-pipeline)
+
+
 
 ## 💼 Experience
 
